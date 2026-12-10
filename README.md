@@ -1,21 +1,21 @@
 <div align="center">
 
 ```
-╔═══════════════════════════════════════════════════════════════╗
-║                                                               ║
-║      ██╗  ██╗ █████╗ ██████╗ ██╗███████╗██╗  ██╗            ║
-║      ██║  ██║██╔══██╗██╔══██╗██║██╔════╝██║  ██║            ║
-║      ███████║███████║██████╔╝██║███████╗███████║            ║
-║      ██╔══██║██╔══██║██╔══██╗██║╚════██║██╔══██║            ║
-║      ██║  ██║██║  ██║██║  ██║██║███████║██║  ██║            ║
-║      ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚══════╝╚═╝  ╚═╝            ║
-║                                                               ║
-╚═══════════════════════════════════════════════════════════════╝
+╔═══════════════════════════════════════════════════════╗
+║                                                       ║
+║      ██╗  ██╗ █████╗ ██████╗ ██╗███████╗██╗  ██╗      ║
+║      ██║  ██║██╔══██╗██╔══██╗██║██╔════╝██║  ██║      ║
+║      ███████║███████║██████╔╝██║███████╗███████║      ║
+║      ██╔══██║██╔══██║██╔══██╗██║╚════██║██╔══██║      ║
+║      ██║  ██║██║  ██║██║  ██║██║███████║██║  ██║      ║
+║      ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚══════╝╚═╝  ╚═╝      ║
+║                                                       ║
+╚═══════════════════════════════════════════════════════╝
 ```
 
 ### `< Backend Engineer />` &nbsp;·&nbsp; `{ Distributed Systems }` &nbsp;·&nbsp; `[AI & Cloud Native]`
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&width=650&lines=Building+distributed+systems+that+scale+under+failure+%F0%9F%9A%80;Golang+%7C+gRPC+%7C+Kafka+%7C+Kubernetes+%7C+Docker;LLM+Integrations+%7C+RAG+Pipelines+%7C+MCP+Servers;Node.js+%7C+TypeScript+%7C+React+%7C+Full-Stack)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Python+%7C+FastAPI+%7C++Typescript+;Azure+%7C+Docker+%7C+Azure+Service+Bus;React+%7C+PostgreSQL+%7CMongoDB+%7C+Redis;+LangChain+%7C+LangGraph+%7C+Azure+AI)](https://git.io/typing-svg)
 
 </div>
 
@@ -24,38 +24,42 @@
 
 ## 🧠 About Me
 
-```go
-package main
 
-type Harish struct {
-    Role        string
-    Expertise   []string
-    AIStack     []string
-    Building    string
-    Learning    []string
-    OpenTo      string
-    Motto       string
-}
+```python
+class Harish:
+    def __init__(self):
+        self.role = "Backend Engineer & AI Systems Builder"
 
-func main() {
-    me := Harish{
-        Role: "Backend Engineer & AI Systems Builder",
-        Expertise: []string{
+        self.expertise = [
             "Distributed Systems & Microservices",
             "Event-Driven Architecture",
             "Cloud-Native Infrastructure",
-        },
-        AIStack: []string{
-            "LLM Integration", "RAG Pipelines",
-            "MCP Servers", "Agentic Workflows",
-        },
-        Building: "Production-grade AI backends + distributed platforms",
-        Learning: []string{"Azure", "AWS", "Advanced System Design"},
-        OpenTo:   "Impactful open source & large-scale collaborations",
-        Motto:    "Resilient by design. Intelligent by architecture.",
-    }
-    _ = me
-}
+        ]
+
+        self.ai_stack = [
+            "LLM Integration",
+            "RAG Pipelines",
+            "MCP Servers",
+            "Agentic Workflows",
+            "Azure AI",
+            "LangChain",
+            "LangGraph",
+        ]
+
+        self.building = "Production-grade AI backends + distributed platforms"
+
+        self.learning = [
+            "AI",
+            "System Design",
+        ]
+
+        self.open_to = "Impactful open source & large-scale collaborations"
+
+        self.motto = "Resilient by design. Intelligent by architecture."
+
+
+if __name__ == "__main__":
+    me = Harish()
 ```
 
 <br clear="right"/>
@@ -68,14 +72,14 @@ func main() {
 
 **Languages & Runtimes**
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 **Frontend**
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 **AI & LLM**
@@ -87,9 +91,10 @@ func main() {
 
 **Messaging & APIs**
 
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
+
 ![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=for-the-badge&logo=grpc&logoColor=white)
 ![REST](https://img.shields.io/badge/REST_API-FF6B35?style=for-the-badge&logoColor=white)
+![Websocket](https://img.shields.io/badge/Websocket-3B7909?style=for-the-badge&logoColor=white)
 
 **Databases**
 
@@ -101,6 +106,7 @@ func main() {
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+
 </div>
 
 ---
@@ -161,8 +167,6 @@ func main() {
 ---
 
 <div align="center">
-
-*"The best systems are resilient by design, scalable by default, and intelligent by architecture."*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=harish9344&color=00d9ff&style=flat-square&label=Profile+Views)
 
